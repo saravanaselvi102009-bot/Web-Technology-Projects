@@ -1,2 +1,1 @@
-# Web Technology
-
+Web Mini Project
